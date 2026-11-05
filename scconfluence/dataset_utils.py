@@ -321,6 +321,13 @@ def configure_multimodal_dataset(
     cross_relations = {
         mod_pair: mdata.uns[f"cross_{mod_pair}"] for mod_pair in modality_pairs
     }
+    for mod_pair, cost in cross_relations.items():
+        if not np.isfinite(cost).all():
+            raise ValueError(
+                f"Cross-modal cost matrix 'cross_{mod_pair}' contains NaN or infinite "
+                "values. Check the shared-feature preprocessing before constructing "
+                "the model; correlation distances are undefined for constant rows."
+            )
     return MModalDataset(
         datasets={mod: dataset for mod, dataset in unimodal_datasets.items()},
         cross_relations=cross_relations,

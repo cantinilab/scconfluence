@@ -33,7 +33,7 @@ uncoupled autoencoders and Inverse Optimal Transport to learn low-dimensional ce
 embeddings. These embeddings can then be used for visualization and clustering, useful
 for discovering  subpopulations of cells, and for imputation of features across
 modalities.
-`Read the preprint! <https://www.biorxiv.org/content/10.1101/2024.02.26.582051v1>`_
+`Read the paper! <https://www.nature.com/articles/s41467-024-51382-x>`_
 
 .. image:: ../../model.png
    :alt: Explanatory figure
@@ -49,8 +49,7 @@ via PyPI
 ^^^^^^^^
 
 On all operating systems, the easiest way to install scConfluence is via PyPI.
-Installation should typically take a minute and is continuously tested with Python 3.10
-on an Ubuntu virtual machine.
+Installation should typically take a minute and is continuously tested.
 
 .. code-block:: bash
 
@@ -124,7 +123,6 @@ Citation
      author = {Jules Samaran and Gabriel Peyre and Laura Cantini},
      title = {scConfluence : single-cell diagonal integration with regularized Inverse Optimal Transport on weakly connected features},
      year = {2024},
-     doi = {10.1101/2024.02.26.582051},
-     publisher = {Cold Spring Harbor Laboratory},
-     journal = {bioRxiv}
+     doi = {10.1038/s41467-024-51382-x},
+     journal = {Nature Communications}
    }

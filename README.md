@@ -10,7 +10,7 @@ uncoupled autoencoders and Inverse Optimal Transport to learn low-dimensional ce
 embeddings. These embeddings can then be used for visualization and clustering, useful 
 for discovering  subpopulations of cells, and for imputation of features across 
 modalities.
-[Read the preprint!](https://www.biorxiv.org/content/10.1101/2024.02.26.582051v1)
+[Read the paper!](https://www.nature.com/articles/s41467-024-51382-x)
 
 ![figure](model.png)
 
@@ -22,8 +22,7 @@ ecosystem, in particular Muon and Scanpy.
 ### via PyPI
 
 On all operating systems, the easiest way to install scConfluence is via PyPI. 
-Installation should typically take a minute and is continuously tested with Python 3.10 
-on an Ubuntu virtual machine.
+Installation should typically take a minute and is continuously tested.
 
 ```bash
 pip install scconfluence
@@ -48,8 +47,7 @@ pytest .
 
 scConfluence takes as an input a MuData object and populates its `obsm` field 
 with the latent embeddings. Visit http://scconfluence.rtfd.io/ for 
-more documentation and tutorials (which can be found now in the tutorials folder of 
-this repository).
+more documentation and tutorials (in docs/source/tutorials on this repository).
 
 You may download a preprocessed 10X Multiome demo dataset [here](https://figshare.com/s/b0840d90e42e37fa165f).
 
@@ -85,18 +83,17 @@ sc.tl.umap(mdata)
 sc.pl.umap(mdata)
 ```
 
-## Our preprint
-https://www.biorxiv.org/content/10.1101/2024.02.26.582051v1
+## Our paper
+https://www.nature.com/articles/s41467-024-51382-x
 ```bibtex
 @article {Samaran2024unpaired,
   author = {Jules Samaran and Gabriel Peyre and Laura Cantini},
   title = {scConfluence : single-cell diagonal integration with regularized Inverse Optimal Transport on weakly connected features},
   year = {2024},
-  doi = {10.1101/2024.02.26.582051},
-  publisher = {Cold Spring Harbor Laboratory},
-  journal = {bioRxiv}
+  doi = {10.1038/s41467-024-51382-x},
+  journal = {Nature Communications}
 }
 ```
 
 If you're looking for the repository with code to reproduce the experiments in our 
-preprint, [here it is!](https://github.com/cantinilab/scc_reproducibility)
+paper, [here it is!](https://github.com/cantinilab/scc_reproducibility)
